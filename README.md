@@ -2,12 +2,12 @@ SideQuest – Student Side Hustle Finder
 
 Find a Side Hustle That Fits Your Life
 
-1. Introduction
+◾Introduction
 
 SideQuest is a web-based application designed to help students discover suitable side hustle opportunities based on their skills and available free time.
 The application provides practical earning ideas without disturbing students' academic schedules. It helps students identify opportunities that match their interests, abilities, and time availability.
 
-2. Project Objectives
+🎯 Project Objectives 
 
 Help students discover suitable part-time earning opportunities.
 
@@ -19,7 +19,7 @@ Encourage skill development and financial independence.
 
 Provide realistic, low-cost starting ideas.
 
-3. Key Features
+🔑 Features
 
 Time Selection: Select available free hours per week.
 
@@ -35,7 +35,7 @@ First-Step Guidance: Provide suggestions for getting started.
 
 Mobile-Friendly Design: Access the application on smartphones and computers.
 
-4. Available Side Hustle Categories
+🔘 Side Hustle Categories 
 
 Peer Tutoring
 
@@ -55,7 +55,7 @@ Handmade Small Goods
 
 Study Notes and Templates
 
-5. Technologies Used
+👩🏻‍💻 Technologies Used
 
 HTML – Webpage structure.
 
@@ -67,7 +67,7 @@ GitHub – Source code management.
 
 GitHub Pages – Website hosting and deployment.
 
-6. How It Works
+🛠️ How it works
 
 Open the SideQuest application.
 
@@ -81,12 +81,12 @@ View the recommended side hustle opportunities.
 
 Follow the suggested first steps.
 
-7. Live Application
+🔺Live Application
 
 Visit SideQuest:
 https://varalakshmir15.github.io/sidequest/
 
-8. Project Benefits
+📌 Benefits
 
 Saves time when searching for earning opportunities.
 
@@ -98,7 +98,7 @@ Supports flexible learning and earning.
 
 Promotes creativity and entrepreneurship.
 
-9. Future Enhancements
+🔮 Future Enhancement 
 
 Add user registration and login.
 
@@ -114,7 +114,7 @@ Provide location-based opportunities.
 
 Develop an Android application.
 
-10. Conclusion
+🔚 Conclusion
 
 SideQuest is a student-focused web application that connects skills and available time with practical side hustle opportunities. It encourages students to explore their abilities, gain experience, and work towards financial independence while keeping education a priority.
 Project Name: SideQuest
