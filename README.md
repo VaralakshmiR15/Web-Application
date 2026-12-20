@@ -20,7 +20,7 @@ No package installation or build step is required.
    python3 -m http.server 8000
    ```
 
-3. Open [http://localhost:8000](http://localhost:8000).
+3. Open https://varalakshmir15.github.io/sidequest/
 
 You can also open `index.html` directly in a browser, though serving it locally more closely matches deployment.
 
