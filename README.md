@@ -1,123 +1,37 @@
-SideQuest – Student Side Hustle Finder
+# SideQuest
 
-Find a Side Hustle That Fits Your Life
+SideQuest helps students find practical, low-cost side hustles that fit their weekly availability and existing skills. It is a dependency-free, static web app built with HTML, CSS, and JavaScript.
 
-◾Introduction
+## Features
 
-SideQuest is a web-based application designed to help students discover suitable side hustle opportunities based on their skills and available free time.
-The application provides practical earning ideas without disturbing students' academic schedules. It helps students identify opportunities that match their interests, abilities, and time availability.
+- Match side hustle ideas to selected skills and free hours per week.
+- Show a skill-match score, typical time commitment, approximate startup cost, and a suggested first step.
+- Responsive layout for desktop and mobile.
+- Clear guidance when no skills are selected or no close matches are found.
 
-🎯 Project Objectives 
+## Run locally
 
-Help students discover suitable part-time earning opportunities.
+No package installation or build step is required.
 
-Match side hustles with individual skills.
+1. Clone the repository.
+2. From the project root, start a local static server:
 
-Recommend opportunities based on weekly free time.
+   ```sh
+   python3 -m http.server 8000
+   ```
 
-Encourage skill development and financial independence.
+3. Open [http://localhost:8000](http://localhost:8000).
 
-Provide realistic, low-cost starting ideas.
+You can also open `index.html` directly in a browser, though serving it locally more closely matches deployment.
 
-🔑 Features
+## Environment variables
 
-Time Selection: Select available free hours per week.
+The app runs entirely in the browser and does not currently require environment variables, API keys, or a backend. `.env.example` is included as a placeholder for future configuration; never put secrets in frontend code or commit a real `.env` file.
 
-Skill Selection: Choose from writing, teaching, design, technology, social media, organizing, crafts and languages.
+## Deploy with GitHub Pages
 
-Smart Matching: Find side hustle ideas based on selected skills.
+In the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and the `/ (root)` folder, then save. GitHub Pages will publish `index.html` at the repository's Pages URL.
 
-Match Percentage: Display skill-match percentages.
+## Matching notes
 
-Cost Estimation: Show approximate starting costs.
-
-First-Step Guidance: Provide suggestions for getting started.
-
-Mobile-Friendly Design: Access the application on smartphones and computers.
-
-🔘 Side Hustle Categories 
-
-Peer Tutoring
-
-Proofreading and Editing
-
-Simple Design Gigs
-
-Social Media Helper
-
-Tech Setup and Troubleshooting
-
-Campus Photo Sessions
-
-Organizing and Errand Help
-
-Handmade Small Goods
-
-Study Notes and Templates
-
-👩🏻‍💻 Technologies Used
-
-HTML – Webpage structure.
-
-CSS – Styling and responsive design.
-
-JavaScript – Matching logic and interactive functionality.
-
-GitHub – Source code management.
-
-GitHub Pages – Website hosting and deployment.
-
-🛠️ How it works
-
-Open the SideQuest application.
-
-Select the number of free hours available per week.
-
-Choose your skills from the given options.
-
-Click the Find My Matches button.
-
-View the recommended side hustle opportunities.
-
-Follow the suggested first steps.
-
-🔺Live Application
-
-Visit SideQuest:
-https://varalakshmir15.github.io/sidequest/
-
-📌 Benefits
-
-Saves time when searching for earning opportunities.
-
-Encourages students to use their existing skills.
-
-Requires minimal initial investment for many suggestions.
-
-Supports flexible learning and earning.
-
-Promotes creativity and entrepreneurship.
-
-🔮 Future Enhancement 
-
-Add user registration and login.
-
-Include estimated earnings in Indian Rupees.
-
-Add more side hustle categories.
-
-Introduce personalized recommendations.
-
-Add a saved opportunities section.
-
-Provide location-based opportunities.
-
-Develop an Android application.
-
-🔚 Conclusion
-
-SideQuest is a student-focused web application that connects skills and available time with practical side hustle opportunities. It encourages students to explore their abilities, gain experience, and work towards financial independence while keeping education a priority.
-Project Name: SideQuest
-Project Type: Web Application
-Domain: Student Productivity and Entrepreneurship
-Deployment: GitHub Pages
+Recommendations are based on overlap between selected skills and each idea's listed skills, filtered by weekly hours. Cost ranges and earning opportunities are illustrative starting points, not guarantees; actual costs and demand vary by location and experience.
